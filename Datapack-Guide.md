@@ -111,12 +111,6 @@ Tag input in 1.21.1:
 
 ## 2. Conveyor Smelter Recipes (`conveyorandautomation:conveyor_smelting`)
 
-> **Native Vanilla Smelting Support:**
-> The Conveyor Smelter automatically runs **all standard furnace recipes** (`minecraft:smelting`)
-> You only need to define a `conveyorandautomation:conveyor_smelting` recipe when:
-> 1. You want a custom recipe exclusive to conveyor lines.
-> 2. You want a much faster or customized cooking speed than the standard furnace.
-
 ### Parameter Specification
 | Parameter | Type | Required | Default | Description |
 |---|---|:---:|:---:|---|
