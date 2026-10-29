@@ -11,5 +11,5 @@
 
 ---
 
-* [Issue Tracker](https://github.com/Zetakron/Conveyor-Automation/issues)
+* [Issue Tracker](https://github.com/Zetakron/Conveyors-Automation/issues)
 
